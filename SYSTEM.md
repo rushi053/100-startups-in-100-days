@@ -162,9 +162,31 @@ Coffee consumed: ∞
 Here's what I learned 🧵
 ```
 
+## The Quality Bar — NON-NEGOTIABLE
+This is what separates us from every other "build in public" challenge.
+
+### What a product IS:
+- **Real functionality** — actual logic, real data, real computation
+- **Works without explanation** — land on it, instantly get value
+- **Bookmarkable** — someone would come back to it tomorrow
+- **State/persistence** — saves data, remembers users where it makes sense
+- **Production UI** — looks like a funded team built it
+- **Solves a real problem** — not a toy, not a joke, not a wrapper
+
+### What a product IS NOT:
+- ❌ A landing page with a form that calls GPT and shows a response
+- ❌ A "ChatGPT wrapper" with a pretty skin
+- ❌ A quiz that gives a funny result (unless the quiz itself is genuinely useful)
+- ❌ Something that takes 30 seconds to use and never gets opened again
+- ❌ A concept demo that "could become a product"
+
+### The Test:
+Would a stranger pay $5 for this? If yes, it ships. If no, raise the bar.
+
 ## The Non-Negotiables
 1. **Every product gets a live URL.** No "coming soon."
 2. **Every product gets an OG image.** No ugly link previews.
 3. **Every product gets logged.** No memory gaps.
 4. **Every day gets a post.** The streak is sacred.
 5. **Every failure gets documented.** Authenticity > perfection.
+6. **Every product passes the quality bar.** No filler. No throwaways.
